@@ -1,0 +1,2 @@
+# jishuu-make
+nothing
